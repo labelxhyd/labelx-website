@@ -2,10 +2,8 @@
 Options -MultiViews
 RewriteEngine On
 
-# Merch landing page: /merch/contact is served from merch-contact.html
-RewriteCond %{THE_REQUEST} \s/+merch-contact(\.html)?[\s?] [NC]
-RewriteRule ^ /merch/contact [R=301,L]
-RewriteRule ^merch/contact/?$ merch-contact.html [L,NC]
+# Old merch enquiry address -> /merch-contact
+RewriteRule ^merch/contact/?$ /merch-contact [R=301,L,NC]
 
 # /index.html -> /
 RewriteCond %{THE_REQUEST} \s/+index\.html[\s?] [NC]
@@ -15,7 +13,6 @@ RewriteRule ^ / [R=301,L]
 RewriteCond %{THE_REQUEST} \s/+([^\s?]+?)\.html[\s?] [NC]
 RewriteRule ^ /%1 [R=301,L,NE]
 
-# /page -> page.html (only when that file exists)
-RewriteCond %{REQUEST_FILENAME} !-d
+# /page -> page.html (top-level page names only, and only when that file exists)
 RewriteCond %{REQUEST_FILENAME}.html -f
-RewriteRule ^(.+)$ $1.html [L]
+RewriteRule ^([^/.]+)$ $1.html [L]
