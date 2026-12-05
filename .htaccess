@@ -2,6 +2,11 @@
 Options -MultiViews
 RewriteEngine On
 
+# Merch landing page: /merch/contact is served from merch-contact.html
+RewriteCond %{THE_REQUEST} \s/+merch-contact(\.html)?[\s?] [NC]
+RewriteRule ^ /merch/contact [R=301,L]
+RewriteRule ^merch/contact/?$ merch-contact.html [L,NC]
+
 # /index.html -> /
 RewriteCond %{THE_REQUEST} \s/+index\.html[\s?] [NC]
 RewriteRule ^ / [R=301,L]

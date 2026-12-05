@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Start a Merch Project — LabelX Merch | LabelX Studio</title>
+<meta name="description" content="Tell LabelX Merch what you need. Branded apparel and accessories for teams, events and growing brands, made in Hyderabad.">
+<link rel="canonical" href="https://labelx.studio/merch/contact">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Start a Merch Project — LabelX Merch">
+<meta property="og:description" content="Branded apparel and accessories for teams, events and growing brands. Share your requirement and we'll come back with a practical starting point.">
+<meta property="og:url" content="https://labelx.studio/merch/contact">
+<meta property="og:image" content="https://labelx.studio/assets/images/merch/merch-tee-portrait.webp">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="/styles.css?v=1.1" />
+<style>
+/* Same tokens and type as the merch page (/merch) */
+:root{--ink:#111;--paper:#f7f7f4;--muted:#777;--line:#deded9;--blue:#000DFF;--max:1440px}
+*{box-sizing:border-box}
+main.lxm{display:block;background:var(--paper);color:var(--ink);font-family:Arial,Helvetica,sans-serif;line-height:normal}
+main.lxm p{margin-top:0}
+main.lxm button,main.lxm input,main.lxm textarea{font:inherit}
+main.lxm img{display:block;width:100%;height:100%;object-fit:cover;max-width:none}
+.wrap{width:min(var(--max),calc(100% - 64px));margin:auto}
+.topline{background:#111;color:#fff;text-align:center;font-size:11px;letter-spacing:.13em;text-transform:uppercase;padding:11px 16px}
+.kicker{font-size:11px;letter-spacing:.14em;text-transform:uppercase;margin-bottom:16px}
+
+/* Split hero: blue brief panel + form */
+.mc-split{display:grid;grid-template-columns:1fr 1fr;min-height:calc(100vh - 120px)}
+.mc-brief{background:var(--blue);color:#fff;padding:64px 64px 56px;display:flex;flex-direction:column;justify-content:space-between;gap:56px}
+.mc-brief .kicker{color:rgba(255,255,255,.76)}
+.mc-brief h1{font-size:clamp(46px,5.4vw,96px);line-height:.84;letter-spacing:-.085em;text-transform:uppercase;margin:0 0 26px;font-weight:900}
+.mc-brief .lead{font-size:16px;line-height:1.6;max-width:420px;margin:0;color:rgba(255,255,255,.86)}
+.mc-steps{border-top:1px solid rgba(255,255,255,.38)}
+.mc-step{display:grid;grid-template-columns:44px 1fr;gap:12px;padding:16px 0;border-bottom:1px solid rgba(255,255,255,.38)}
+.mc-step .n{font-size:11px;color:rgba(255,255,255,.7);padding-top:3px}
+.mc-step h3{font-size:15px;text-transform:uppercase;letter-spacing:-.02em;margin:0 0 4px}
+.mc-step p{font-size:13px;line-height:1.5;color:rgba(255,255,255,.76);margin:0}
+.mc-direct{display:flex;flex-wrap:wrap;gap:10px 26px;font-size:11px;letter-spacing:.12em;text-transform:uppercase}
+.mc-direct a{border-bottom:1px solid rgba(255,255,255,.7);padding-bottom:4px}
+.mc-direct a:hover{opacity:.7}
+
+.mc-formside{padding:56px 64px;display:flex;flex-direction:column;justify-content:center}
+.mc-formside .kicker{color:#666}
+.mc-formside h2{font-size:clamp(34px,3.6vw,54px);line-height:.9;letter-spacing:-.075em;text-transform:uppercase;margin:0 0 12px;font-weight:900}
+.mc-formside .sub{font-size:14px;line-height:1.6;color:#666;max-width:420px;margin:0 0 34px}
+.mc-form{display:grid;gap:18px;max-width:560px}
+.mc-form label{display:block;font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:#555}
+.mc-form label .opt{color:#999;letter-spacing:.08em}
+.mc-form input,.mc-form textarea{display:block;width:100%;border:0;border-bottom:1px solid #bdbdb6;background:transparent;color:var(--ink);padding:12px 0;outline:none;border-radius:0;font-size:16px;transition:border-color .2s ease}
+.mc-form input:focus,.mc-form textarea:focus{border-bottom-color:var(--blue)}
+.mc-form input::placeholder,.mc-form textarea::placeholder{color:#a3a39c}
+.mc-form textarea{min-height:90px;resize:vertical}
+.mc-submit{display:inline-flex;align-items:center;justify-content:center;gap:22px;justify-self:start;border:1px solid var(--blue);background:var(--blue);color:#fff;padding:17px 22px;font-size:11px;letter-spacing:.12em;text-transform:uppercase;cursor:pointer;transition:background .2s ease,border-color .2s ease}
+.mc-submit:hover{background:#000;border-color:#000}
+.mc-submit:disabled{opacity:.6;cursor:wait}
+.mc-note{font-size:12px;color:#888;line-height:1.5;margin:0}
+.mc-form .form-status-msg{margin-top:0}
+.form-hp{position:absolute!important;left:-9999px!important;width:1px;height:1px;overflow:hidden}
+
+/* What we make strip */
+.mc-make{padding:90px 0;background:#e9e9e4}
+.mc-make-head{display:flex;justify-content:space-between;align-items:flex-end;gap:30px;margin-bottom:30px}
+.mc-make-head h2{font-size:clamp(36px,5vw,68px);letter-spacing:-.075em;line-height:.9;text-transform:uppercase;margin:0;font-weight:900}
+.mc-make-head .kicker{color:#666}
+.mc-links{display:flex;flex-wrap:wrap;gap:10px}
+.mc-link{border:1px solid var(--ink);padding:13px 17px;font-size:11px;letter-spacing:.1em;text-transform:uppercase;white-space:nowrap;transition:background .2s ease,color .2s ease}
+.mc-link:hover{background:var(--ink);color:#fff}
+.mc-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.mc-tile{position:relative;height:340px;overflow:hidden;background:#ddd}
+.mc-tile img{transition:transform .6s ease}
+.mc-tile:hover img{transform:scale(1.04)}
+.mc-tile:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(0,0,0,.6),transparent 55%)}
+.mc-tile span{position:absolute;z-index:1;left:18px;bottom:16px;color:#fff;font-size:20px;font-weight:900;letter-spacing:-.05em;text-transform:uppercase}
+
+@media(max-width:1000px){.mc-split{grid-template-columns:1fr;min-height:0}.mc-brief,.mc-formside{padding:64px 36px}
+/* phones/tablets: headline, then the form, then steps + contact */
+.mc-brief{display:contents}.mc-brief-top,.mc-brief-bottom{background:var(--blue);color:#fff;padding:56px 36px}.mc-brief-top{order:1;padding-bottom:48px}.mc-formside{order:2}.mc-brief-bottom{order:3}.mc-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:620px){.wrap{width:calc(100% - 36px)}.mc-formside,.mc-brief-top,.mc-brief-bottom{padding:44px 18px}.mc-brief h1{font-size:clamp(50px,15vw,84px)}.mc-make{padding:64px 0}.mc-make-head{flex-direction:column;align-items:flex-start}.mc-grid{gap:10px}.mc-tile{height:220px}.mc-tile span{font-size:16px;left:12px;bottom:12px}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{transition:none!important}}
+</style>
+</head>
+<body>
+  <!-- Navigation -->
+  <nav class="main-nav">
+    <div class="nav-links">
+      <a href="/about">About</a>
+      <a href="/work">Work</a>
+      <a href="/merch" class="active">Merch</a>
+    </div>
+    <div class="nav-logo">
+      <a href="/">
+        <img src="/assets/images/Logo_Top.png" alt="LabelX Studio" style="height: 22px; object-fit: contain;">
+      </a>
+    </div>
+    <div class="hamburger"><span></span><span></span><span></span></div>
+  </nav>
+<main class="lxm">
+<div class="topline">Made for teams, brands & big moments · Hyderabad, India</div>
+<section class="mc-split">
+  <div class="mc-brief">
+    <div class="mc-brief-top">
+      <div class="kicker">LabelX Merch / Enquire</div>
+      <h1>Let’s make<br>your merch.</h1>
+      <p class="lead">Apparel and accessories made to put your brand out in the world. Tell us what you need and we’ll come back with a practical starting point.</p>
+    </div>
+    <div class="mc-brief-bottom">
+      <div class="mc-steps">
+        <div class="mc-step"><span class="n">01</span><div><h3>We review your brief</h3><p>Quantity, timeline, branding and budget.</p></div></div>
+        <div class="mc-step"><span class="n">02</span><div><h3>We share suitable options</h3><p>The right products, colours, materials and branding methods.</p></div></div>
+        <div class="mc-step"><span class="n">03</span><div><h3>We confirm specs and quote</h3><p>Production starts after approval.</p></div></div>
+      </div>
+      <div class="mc-direct" style="margin-top:28px">
+        <a href="tel:+919866984469">+91 98669 84469</a>
+        <a href="https://wa.me/919866984469" target="_blank" rel="noopener">WhatsApp</a>
+        <a href="mailto:hey@labelx.studio">hey@labelx.studio</a>
+      </div>
+    </div>
+  </div>
+  <div class="mc-formside" id="enquire">
+    <div class="kicker">Have a project in mind?</div>
+    <h2>Tell us your<br>requirement.</h2>
+    <p class="sub">Share a few details about what you’re looking to make. It takes less than a minute.</p>
+    <form class="mc-form" id="merchContactForm" action="https://api.web3forms.com/submit" method="POST">
+      <input type="hidden" name="access_key" value="2bed50ee-d373-411b-bc15-bad450af72d5">
+      <input type="hidden" name="subject" value="New Merch Lead - Merch Contact Page">
+      <input type="hidden" name="from_name" value="LabelX Merch Contact Page">
+      <input type="hidden" name="lead_source" value="labelx.studio/merch/contact">
+      <input class="form-hp" type="checkbox" name="botcheck" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <label>Name<input name="name" type="text" autocomplete="name" placeholder="Your name" required></label>
+      <label>Phone<input name="phone" type="tel" autocomplete="tel" inputmode="tel" placeholder="Phone number" pattern="[0-9+\(\)\-\s]{7,}" required></label>
+      <label>Company name <span class="opt">(optional)</span><input name="company" type="text" autocomplete="organization" placeholder="Company or brand name"></label>
+      <label>Requirement<textarea name="requirement" placeholder="What do you need? Products, quantity, timeline, event or idea…" required></textarea></label>
+      <button class="mc-submit" type="submit">Send requirement ↗</button>
+      <div class="form-status-msg" aria-live="polite"></div>
+      <p class="mc-note">We only use these details to reply to your enquiry.</p>
+    </form>
+  </div>
+</section>
+<section class="mc-make">
+  <div class="wrap">
+    <div class="mc-make-head">
+      <div><div class="kicker">What we make</div><h2>Apparel &amp;<br>accessories.</h2></div>
+      <div class="mc-links">
+        <a class="mc-link" href="/assets/images/merch/Merch Catalog TEES-updated.pdf">Apparel catalogue ↓</a>
+        <a class="mc-link" href="/assets/images/merch/Merch Catalog Leather-updated.pdf">Accessories catalogue ↓</a>
+        <a class="mc-link" href="/merch">See LabelX Merch ↗</a>
+      </div>
+    </div>
+    <div class="mc-grid">
+      <div class="mc-tile"><img src="/assets/images/merch/merch-tee-portrait.webp" alt="Model in a white LabelX Studio logo tee" loading="lazy"><span>Tees</span></div>
+      <div class="mc-tile"><img src="/assets/images/merch/merch-cap-portrait.webp" alt="Cobalt blue LabelX Studio embroidered cap" style="object-position:center 30%" loading="lazy"><span>Caps</span></div>
+      <div class="mc-tile"><img src="/assets/images/merch/merch-tote.webp" alt="Cobalt blue LabelX Studio canvas tote bag" loading="lazy"><span>Tote bags</span></div>
+      <div class="mc-tile"><img src="/assets/images/merch/merch-keychain.webp" alt="LabelX Studio branded keychain set clipped to denim" loading="lazy"><span>Accessories</span></div>
+    </div>
+  </div>
+</section>
+</main>
+  <!-- Unified Footer -->
+  <footer class="new-footer section-dark">
+    <div class="footer-top-grid">
+      <div class="footer-menu-col">
+        <h4>Menu</h4>
+        <ul>
+          <li><a href="/about">About</a></li>
+          <li><a href="/work">Work</a></li>
+          <li><a href="/merch">Merch</a></li>
+        </ul>
+      </div>
+      <div class="footer-social-col">
+        <h4>Social</h4>
+        <ul>
+          <li><a href="https://www.instagram.com/labelx.studio" target="_blank">Instagram</a></li>
+          <li><a href="https://www.instagram.com/labelx.merch" target="_blank" rel="noopener">Merch Instagram</a></li>
+          <li><a href="https://www.linkedin.com/company/labelx-studio" target="_blank">LinkedIn</a></li>
+          <li><a href="https://wa.me/919866984469" target="_blank">WhatsApp</a></li>
+        </ul>
+      </div>
+      <div class="footer-hero-col">
+        <h2>We build fashion and lifestyle brands.<br>From the first idea to the final experience.</h2>
+        <a href="/contact" class="get-in-touch">Get In Touch</a>
+      </div>
+    </div>
+    <div class="footer-bottom-logo">
+      <img src="/assets/images/Logo_Bottom.png" alt="LABELX.STUDIO" />
+    </div>
+  </footer>
+<script src="/main.js"></script>
+</body>
+</html>
